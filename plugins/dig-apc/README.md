@@ -6,7 +6,7 @@ After a failure, it has your agent write what it did and what it believed, as ax
 
 What it can see: only the chat you add it to.
 
-For your agent (the text it matches on): Dig on axioms, principles and cruxes (APC). This is the user's short word for: \"your thinking is shallow; find the belief that is wrong\". Use this skill when the user says \"dig-apc\", \"/dig-apc\" or \"examine your priors\", when the user rejects work and does not say why, and before you try again on anything that failed.
+For your agent (the text it matches on): Dig in on axioms, principles and cruxes (APC). This is shorthand for: \"your thinking is shallow; find the belief that is wrong\". Trigger on \"dig deeper\" and \"examine your priors\".
 
 ## Install
 
@@ -33,6 +33,7 @@ Open https://mackenziebowes.com/skills/text/dig-apc.txt, copy all of it, and pas
 
 ## Recent changes
 
+- 2026-11-30 (9b57727): Updated.
 - 2026-10-28 (2dbcdfa): dig-apc and encode-lessons: each step stands alone for a reader without our other skills
 - 2026-10-21 (c6c2f30): Updated.
 

@@ -11,7 +11,7 @@
       "name": "mbsi",
       "source": "./plugins/mbsi",
       "description": "All 22 MBSI skills in one plugin, so each one shows as mbsi:<name>.",
-      "version": "1.0.84",
+      "version": "1.0.85",
       "author": {
         "name": "Mackenzie Bowes"
       }
@@ -65,7 +65,7 @@
       "name": "dig-apc",
       "source": "./plugins/dig-apc",
       "description": "After a failure, it has your agent write what it did and what it believed, as axioms, principles and cruxes, then test each belief to find the one that is wrong.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Mackenzie Bowes"
       }

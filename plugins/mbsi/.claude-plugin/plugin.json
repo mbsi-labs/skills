@@ -1,6 +1,6 @@
 {
   "name": "mbsi",
-  "version": "1.0.84",
+  "version": "1.0.85",
   "description": "All 22 MBSI skills in one plugin, so each one shows as mbsi:<name>.",
   "author": {
     "name": "Mackenzie Bowes"
