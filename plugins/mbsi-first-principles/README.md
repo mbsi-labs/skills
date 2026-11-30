@@ -6,7 +6,7 @@ When a rule changes, it redesigns the type model or module from the start instea
 
 What it can see: only the chat you add it to.
 
-For your agent (the text it matches on): Redesign from first principles: fold a new requirement into a design as if it had been there from the start, never bolt it on. Use when a requirement, rule or decision changes an existing design, type model or module, when a fix keeps needing special cases, or when invoked as /first-principles.
+For your agent (the text it matches on): Use when a requirement, rule or decision changes an existing design, type model or module, when a fix keeps needing special cases, or when invoked as /first-principles. Trigger on \"ground-up,\" \"overhaul,\" or \"fold it in.\"
 
 ## Install
 
@@ -41,6 +41,7 @@ The same list is in NOTICE.md.
 
 ## Recent changes
 
+- 2026-11-30 (01e4c75): Repaired mbsi-first-principles
 - 2026-11-25 (357986c): Updated.
 - 2026-11-24 (917ae73): Rename encode-lessons and first-principles with an mbsi- prefix
 

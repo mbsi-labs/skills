@@ -11,7 +11,7 @@
       "name": "mbsi",
       "source": "./plugins/mbsi",
       "description": "All 22 MBSI skills in one plugin, so each one shows as mbsi:<name>.",
-      "version": "1.0.85",
+      "version": "1.0.86",
       "author": {
         "name": "Mackenzie Bowes"
       }
@@ -119,7 +119,7 @@
       "name": "mbsi-first-principles",
       "source": "./plugins/mbsi-first-principles",
       "description": "When a rule changes, it redesigns the type model or module from the start instead of adding another special case.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Mackenzie Bowes"
       }
