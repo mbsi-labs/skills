@@ -33,7 +33,7 @@ Open https://mackenziebowes.com/skills/text/dig-apc.txt, copy all of it, and pas
 
 ## Recent changes
 
-- 2026-11-30 (9b57727): Updated.
+- 2026-11-30 (9b57727): Updated the-ladder and dig-apc to remove complex claudlish + flinches
 - 2026-10-28 (2dbcdfa): dig-apc and encode-lessons: each step stands alone for a reader without our other skills
 - 2026-10-21 (c6c2f30): Updated.
 

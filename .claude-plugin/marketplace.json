@@ -10,8 +10,8 @@
     {
       "name": "mbsi",
       "source": "./plugins/mbsi",
-      "description": "All 22 MBSI skills in one plugin, so each one shows as mbsi:<name>.",
-      "version": "1.0.86",
+      "description": "All 23 MBSI skills in one plugin, so each one shows as mbsi:<name>.",
+      "version": "1.0.89",
       "author": {
         "name": "Mackenzie Bowes"
       }
@@ -165,6 +165,15 @@
       "source": "./plugins/skill-design",
       "description": "A change to a skill, rule or hook ships only if it is small, one or two intentful edits, because every added line carries claims nobody checked.",
       "version": "1.0.11",
+      "author": {
+        "name": "Mackenzie Bowes"
+      }
+    },
+    {
+      "name": "the-ladder",
+      "source": "./plugins/the-ladder",
+      "description": "It asks four versions of you in your own job - drunk, a normal professional, the best in the world at it, and a superhuman savant - what each would do about the same problem, then names the belief that stopped each version below from seeing the next answer.",
+      "version": "1.0.3",
       "author": {
         "name": "Mackenzie Bowes"
       }

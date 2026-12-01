@@ -1,0 +1,9 @@
+{
+  "name": "the-ladder",
+  "version": "1.0.3",
+  "description": "It asks four versions of you in your own job - drunk, a normal professional, the best in the world at it, and a superhuman savant - what each would do about the same problem, then names the belief that stopped each version below from seeing the next answer.",
+  "author": {
+    "name": "Mackenzie Bowes"
+  },
+  "license": "MIT"
+}
